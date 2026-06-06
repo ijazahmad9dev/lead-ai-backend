@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env 
+
+# alembic.ini
+
+
+# dataset
+data/
+frontend/
+test_ui.py
+ui.py
+test.py

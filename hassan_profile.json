@@ -1,0 +1,624 @@
+{
+    "pagination": {
+        "page": 1,
+        "count": 10,
+        "pagination_token": "dXJuOmxpOmFjdGl2aXR5Ojc0NDcyMTE2MDE5OTQxNzg1NjAtMTc3NTU1MzYwODMxNQ=="
+    },
+    "activities": [
+        {
+            "backend_urn": "urn:li:activity:7447608990433177601",
+            "social_detail": {
+                "thread_urn": "urn:li:activity:7446681830981873664",
+                "social_detail_urn": "urn:li:fsd_socialDetail:(urn:li:activity:7446681830981873664,urn:li:activity:7447608990433177601,urn:li:highlightedReply:-)"
+            },
+            "commentary": "Interview \u2192 ATS Updates \u2192 Submittal \u2192 Coffee \u2192 Repeat.\n\nThen, realizing the ATS still needs three more fields filled out before it becomes \u201csearchable.\u201d\n\nThen coffee again.\n\nThe funny part is that none of this is the part recruiters actually enjoy.\n\nThe conversations are the interesting part.\nUnderstanding people, motivations, and timing.\n\nHelping a client see something they hadn\u2019t considered before.\n\nBut somewhere along the way, the job also became about translating those conversations into structured data.\n\nAnd that translation step is where much of the momentum quietly disappears.\n\nOne thing we\u2019ve learned while building CoRecruit is that recruiters don\u2019t need more software asking for attention.\n\nThey need systems that quietly handle the operational side so they can stay focused on the human side.\n\nBecause at the end of the day, great recruiting still looks a lot like:\nCall \u2192 Insight \u2192 Placement.\n\nEverything else should happen in the background.",
+            "interaction_type": "comment",
+            "created_at": 1775648353203,
+            "created_at_iso": "2026-04-08T11:39:13.203Z",
+            "interaction": {
+                "interactor_public_id": "hassanmehmood6195",
+                "interactor_image_url": "https://media.licdn.com/dms/image/v2/D4D03AQGlSFSwyGR7ag/profile-displayphoto-crop_800_800/B4DZru0gtSJIAI-/0/1764943335086?e=1777507200&v=beta&t=maQxOcGYku7svlu1XF0d_Sx7AbpA2OzJRAKb2zixaFc",
+                "comment_text": "It\u2019s impressive how CoRecruit seems to be building a system that lets recruiters focus on insight and relationships, not data entry. Excited to see how this evolves!",
+                "comment_details": {
+                    "comment_urn": "urn:li:fsd_comment:(7447608982564818946,urn:li:activity:7446681830981873664)",
+                    "comment_permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7446681830981873664?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7446681830981873664%2C7447608982564818946%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287447608982564818946%2Curn%3Ali%3Aactivity%3A7446681830981873664%29",
+                    "comment_likes": 0,
+                    "comment_replies": 0,
+                    "commenter_name": "Hassan Mehmood",
+                    "commenter_subtitle": "Building Autonomous Agents & Intelligent Systems | AI-first Engineering | Solution Architect",
+                    "contributed": false,
+                    "commenter_profile_id": "ACoAABgbN54BM3uEoDkawCLi03mcoAoRwwxNq0E",
+                    "display_reason": "VIRAL_COMMENT",
+                    "text": "It\u2019s impressive how CoRecruit seems to be building a system that lets recruiters focus on insight and relationships, not data entry. Excited to see how this evolves!",
+                    "commenter_url": "https://www.linkedin.com/in/hassanmehmood6195",
+                    "commenter_urn": "urn:li:fsd_profile:ACoAABgbN54BM3uEoDkawCLi03mcoAoRwwxNq0E",
+                    "commenter_image_url": "https://media.licdn.com/dms/image/v2/D4D03AQGlSFSwyGR7ag/profile-displayphoto-crop_800_800/B4DZru0gtSJIAI-/0/1764943335086?e=1777507200&v=beta&t=maQxOcGYku7svlu1XF0d_Sx7AbpA2OzJRAKb2zixaFc",
+                    "comment_created_at": 1775648351328
+                },
+                "type": "comment",
+                "interactor_urn": "urn:li:fsd_profile:ACoAABgbN54BM3uEoDkawCLi03mcoAoRwwxNq0E",
+                "text": "Hassan Mehmood commented on this",
+                "interactor_name": "Hassan Mehmood",
+                "interactor_profile_url": "https://www.linkedin.com/in/hassanmehmood6195?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAABgbN54BM3uEoDkawCLi03mcoAoRwwxNq0E"
+            },
+            "content_type": "text",
+            "actor": {
+                "public_id": "ryan-frampton-02623a100",
+                "description": "CEO & Co-founder at CoRecruit (formerly Quil)",
+                "urn": "urn:li:fsd_profile:ACoAABmpzp4B3NXbVMnl67xDwLC5Cx1bueScEy4",
+                "sub_description": "2d \u2022   ",
+                "name": "Ryan Frampton",
+                "profile_url": "https://www.linkedin.com/in/ryan-frampton-02623a100?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAABmpzp4B3NXbVMnl67xDwLC5Cx1bueScEy4",
+                "image_url": "https://media.licdn.com/dms/image/v2/D5603AQFY4af5zvybOQ/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1695415504435?e=1777507200&v=beta&t=zdLuuE2wlvZGOW60C0Gfud7SPWgfF5l49gkJQAgVa4Y"
+            },
+            "urn": "urn:li:fsd_update:(urn:li:activity:7447608990433177601,MEMBER_FEED,DEBUG_REASON,DEFAULT,false)",
+            "activity_url": "https://www.linkedin.com/feed/update/urn:li:activity:7447608990433177601?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7447608990433177601%2CMEMBER_FEED%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=3NZi6nHMreHWWG9NxPlaOQ%3D%3D",
+            "share_url": "https://www.linkedin.com/posts/ryan-frampton-02623a100_interview-ats-updates-submittal-coffee-activity-7446681830981873664-ucnT?utm_source=social_share_send&utm_medium=ios_app&rcm=ACoAAGbM-voBu_aPisjWbxReM6P9nEZfCpgslkI",
+            "id": "7447608990433177601",
+            "social_counts": {
+                "num_shares": 0,
+                "reaction_type_counts": {
+                    "like": 14,
+                    "appreciation": 1
+                },
+                "num_likes": 15,
+                "num_comments": 3
+            },
+            "share_urn": "urn:li:share:7446315029282439169"
+        },
+        {
+            "backend_urn": "urn:li:activity:7447608972674613248",
+            "social_detail": {
+                "thread_urn": "urn:li:activity:7446681830981873664",
+                "social_detail_urn": "urn:li:fsd_socialDetail:(urn:li:activity:7446681830981873664,urn:li:activity:7447608972674613248,urn:li:highlightedReply:-)"
+            },
+            "commentary": "Interview \u2192 ATS Updates \u2192 Submittal \u2192 Coffee \u2192 Repeat.\n\nThen, realizing the ATS still needs three more fields filled out before it becomes \u201csearchable.\u201d\n\nThen coffee again.\n\nThe funny part is that none of this is the part recruiters actually enjoy.\n\nThe conversations are the interesting part.\nUnderstanding people, motivations, and timing.\n\nHelping a client see something they hadn\u2019t considered before.\n\nBut somewhere along the way, the job also became about translating those conversations into structured data.\n\nAnd that translation step is where much of the momentum quietly disappears.\n\nOne thing we\u2019ve learned while building CoRecruit is that recruiters don\u2019t need more software asking for attention.\n\nThey need systems that quietly handle the operational side so they can stay focused on the human side.\n\nBecause at the end of the day, great recruiting still looks a lot like:\nCall \u2192 Insight \u2192 Placement.\n\nEverything else should happen in the background.",
+            "interaction_type": "like",
+            "created_at": 1775648348969,
+            "created_at_iso": "2026-04-08T11:39:08.969Z",
+            "interaction": {
+                "type": "like",
+                "interactor_image_url": "https://media.licdn.com/dms/image/v2/D4D03AQGlSFSwyGR7ag/profile-displayphoto-crop_800_800/B4DZru0gtSJIAI-/0/1764943335086?e=1777507200&v=beta&t=maQxOcGYku7svlu1XF0d_Sx7AbpA2OzJRAKb2zixaFc",
+                "interactor_urn": "urn:li:fsd_profile:ACoAABgbN54BM3uEoDkawCLi03mcoAoRwwxNq0E",
+                "text": "Hassan Mehmood likes this",
+                "interactor_name": "Hassan Mehmood",
+                "interactor_profile_url": "https://www.linkedin.com/in/hassanmehmood6195?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAABgbN54BM3uEoDkawCLi03mcoAoRwwxNq0E",
+                "interactor_public_id": "hassanmehmood6195"
+            },
+            "content_type": "text",
+            "actor": {
+                "public_id": "ryan-frampton-02623a100",
+                "description": "CEO & Co-founder at CoRecruit (formerly Quil)",
+                "urn": "urn:li:fsd_profile:ACoAABmpzp4B3NXbVMnl67xDwLC5Cx1bueScEy4",
+                "sub_description": "2d \u2022   ",
+                "name": "Ryan Frampton",
+                "profile_url": "https://www.linkedin.com/in/ryan-frampton-02623a100?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAABmpzp4B3NXbVMnl67xDwLC5Cx1bueScEy4",
+                "image_url": "https://media.licdn.com/dms/image/v2/D5603AQFY4af5zvybOQ/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1695415504435?e=1777507200&v=beta&t=zdLuuE2wlvZGOW60C0Gfud7SPWgfF5l49gkJQAgVa4Y"
+            },
+            "urn": "urn:li:fsd_update:(urn:li:activity:7447608972674613248,MEMBER_FEED,DEBUG_REASON,DEFAULT,false)",
+            "activity_url": "https://www.linkedin.com/feed/update/urn:li:activity:7447608972674613248?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7447608972674613248%2CMEMBER_FEED%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=vy1UuYhyyr1CxlPbhm1SEQ%3D%3D",
+            "share_url": "https://www.linkedin.com/posts/ryan-frampton-02623a100_interview-ats-updates-submittal-coffee-activity-7446681830981873664-ucnT?utm_source=social_share_send&utm_medium=ios_app&rcm=ACoAAGbM-voBu_aPisjWbxReM6P9nEZfCpgslkI",
+            "id": "7447608972674613248",
+            "social_counts": {
+                "num_shares": 0,
+                "reaction_type_counts": {
+                    "like": 14,
+                    "appreciation": 1
+                },
+                "num_likes": 15,
+                "num_comments": 3
+            },
+            "share_urn": "urn:li:share:7446315029282439169"
+        },
+        {
+            "social_detail": {
+                "thread_urn": "urn:li:activity:7447297205897678849",
+                "social_detail_urn": "urn:li:fsd_socialDetail:(urn:li:activity:7447297205897678849,urn:li:activity:7447596895662804992,urn:li:highlightedReply:-)"
+            },
+            "content": {
+                "type": "image",
+                "images": [
+                    {
+                        "url": "https://media.licdn.com/dms/image/v2/D4D22AQHSs_2ufg5gMg/feedshare-shrink_2048_1536/B4DZ1oP3USHkAs-/0/1775570484665?e=1777507200&v=beta&t=9Xh-ek9Pig-IqwXB2gavd3wJq_yR2qE9aSMVkJEaXmY",
+                        "height": 1536,
+                        "width": 1536
+                    }
+                ],
+                "content_component": "imageComponent"
+            },
+            "backend_urn": "urn:li:activity:7447596895662804992",
+            "commentary": "Most teams building AI agents are asking the wrong question.\n\nIt is not\nWhich model should we use, or which framework should we pick\n\nThe real question is, which architecture actually fits the problem\n\nBecause in practice, not all agent systems behave the same.\n\nLinear pipelines are great when things are predictable and structured.\nThey are deterministic, fast, and easy to control.\n\nLoop-based agents can reason through problems.\nBut they introduce more dynamic behavior, which requires strong guardrails to maintain control. They also come with higher cost and latency.\n\nMulti-agent systems unlock scale through specialization and parallel execution.\nBut without careful coordination, they quickly become harder to manage and debug.\n\nAnd in many cases, you don\u2019t need an agent at all.\nA well-designed pipeline is often enough.\n\nThis is where things usually start to break down.\nNot because the model is not capable\nBut because the system was not designed for how it needs to operate in production\n\n\ud83d\udd39 Inputs are inconsistent\n\ud83d\udd39 Data is incomplete\n\ud83d\udd39 Signals can conflict\n\nThis is where architecture stops being a technical detail\nAnd starts becoming a critical decision\n\nThe teams getting this right are not choosing what is easiest to build\nThey are thinking about reliability, control, and how this scales over time\n\nAI typically does not fail at the model layer\nIt fails at the system level\n\nWhich architecture are you using today\nAnd where is it already starting to show cracks\n\nIf you are building or scaling AI systems and want to get the architecture right from the start, reach out to explore how to approach it properly.\n\nhttps://lnkd.in/dp48U4ev\n\n#ai #aiagents #aisystems #aiarchitecture #aiengineering #agentarchitecture\n#softwarearchitecture #strategisthub",
+            "interaction_type": "comment",
+            "created_at": 1775645469585,
+            "created_at_iso": "2026-04-08T10:51:09.585Z",
+            "interaction": {
+                "interactor_public_id": "hassanmehmood6195",
+                "interactor_image_url": "https://media.licdn.com/dms/image/v2/D4D03AQGlSFSwyGR7ag/profile-displayphoto-crop_800_800/B4DZru0gtSJIAI-/0/1764943335086?e=1777507200&v=beta&t=maQxOcGYku7svlu1XF0d_Sx7AbpA2OzJRAKb2zixaFc",
+                "comment_text": "Right architecture for the right use case is the way to go.",
+                "comment_details": {
+                    "comment_urn": "urn:li:fsd_comment:(7447596881389514752,urn:li:activity:7447297205897678849)",
+                    "comment_permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7447297205897678849?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7447297205897678849%2C7447596881389514752%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287447596881389514752%2Curn%3Ali%3Aactivity%3A7447297205897678849%29",
+                    "comment_likes": 0,
+                    "comment_replies": 0,
+                    "commenter_name": "Hassan Mehmood",
+                    "commenter_subtitle": "Building Autonomous Agents & Intelligent Systems | AI-first Engineering | Solution Architect",
+                    "contributed": false,
+                    "commenter_profile_id": "ACoAABgbN54BM3uEoDkawCLi03mcoAoRwwxNq0E",
+                    "display_reason": "VIRAL_COMMENT",
+                    "text": "Right architecture for the right use case is the way to go.",
+                    "commenter_url": "https://www.linkedin.com/in/hassanmehmood6195",
+                    "commenter_urn": "urn:li:fsd_profile:ACoAABgbN54BM3uEoDkawCLi03mcoAoRwwxNq0E",
+                    "commenter_image_url": "https://media.licdn.com/dms/image/v2/D4D03AQGlSFSwyGR7ag/profile-displayphoto-crop_800_800/B4DZru0gtSJIAI-/0/1764943335086?e=1777507200&v=beta&t=maQxOcGYku7svlu1XF0d_Sx7AbpA2OzJRAKb2zixaFc",
+                    "comment_created_at": 1775645466183
+                },
+                "type": "comment",
+                "interactor_urn": "urn:li:fsd_profile:ACoAABgbN54BM3uEoDkawCLi03mcoAoRwwxNq0E",
+                "text": "Hassan Mehmood commented on this",
+                "interactor_name": "Hassan Mehmood",
+                "interactor_profile_url": "https://www.linkedin.com/in/hassanmehmood6195?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAABgbN54BM3uEoDkawCLi03mcoAoRwwxNq0E"
+            },
+            "content_type": "image",
+            "actor": {
+                "public_id": "syedwajeehgillani",
+                "description": "Looking for a Voice AI Agent? We build solutions that lower support costs and boost booked revenue.",
+                "urn": "urn:li:fsd_profile:ACoAACcp7xIBwq3ZXjMQJw0VQFVJ4Q_nHUSKa84",
+                "sub_description": "22h \u2022   ",
+                "name": "Wajeeh ul Hassan",
+                "profile_url": "https://www.linkedin.com/in/syedwajeehgillani?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAACcp7xIBwq3ZXjMQJw0VQFVJ4Q_nHUSKa84",
+                "image_url": "https://media.licdn.com/dms/image/v2/D4D03AQGQD1StI0nmNA/profile-displayphoto-crop_800_800/B4DZvbXIDoIAAQ-/0/1768911832587?e=1777507200&v=beta&t=1MWy0JEp7jaqbjDeY2MPHKDYVQoAAyr8gg_oeyWsXZI"
+            },
+            "urn": "urn:li:fsd_update:(urn:li:activity:7447596895662804992,MEMBER_FEED,DEBUG_REASON,DEFAULT,false)",
+            "activity_url": "https://www.linkedin.com/feed/update/urn:li:activity:7447596895662804992?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7447596895662804992%2CMEMBER_FEED%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=5oUyWqdW%2B7FKMe8uI%2BSbLQ%3D%3D",
+            "share_url": "https://www.linkedin.com/posts/syedwajeehgillani_ai-aiagents-aisystems-activity-7447297205897678849-RhJa?utm_source=social_share_send&utm_medium=ios_app&rcm=ACoAAGbM-voBu_aPisjWbxReM6P9nEZfCpgslkI",
+            "id": "7447596895662804992",
+            "social_counts": {
+                "num_shares": 0,
+                "reaction_type_counts": {
+                    "like": 8
+                },
+                "num_likes": 8,
+                "num_comments": 1
+            },
+            "share_urn": "urn:li:share:7447282390923763712"
+        },
+        {
+            "social_detail": {
+                "thread_urn": "urn:li:activity:7447297205897678849",
+                "social_detail_urn": "urn:li:fsd_socialDetail:(urn:li:activity:7447297205897678849,urn:li:activity:7447596594574725121,urn:li:highlightedReply:-)"
+            },
+            "content": {
+                "type": "image",
+                "images": [
+                    {
+                        "url": "https://media.licdn.com/dms/image/v2/D4D22AQHSs_2ufg5gMg/feedshare-shrink_2048_1536/B4DZ1oP3USHkAs-/0/1775570484665?e=1777507200&v=beta&t=9Xh-ek9Pig-IqwXB2gavd3wJq_yR2qE9aSMVkJEaXmY",
+                        "height": 1536,
+                        "width": 1536
+                    }
+                ],
+                "content_component": "imageComponent"
+            },
+            "backend_urn": "urn:li:activity:7447596594574725121",
+            "commentary": "Most teams building AI agents are asking the wrong question.\n\nIt is not\nWhich model should we use, or which framework should we pick\n\nThe real question is, which architecture actually fits the problem\n\nBecause in practice, not all agent systems behave the same.\n\nLinear pipelines are great when things are predictable and structured.\nThey are deterministic, fast, and easy to control.\n\nLoop-based agents can reason through problems.\nBut they introduce more dynamic behavior, which requires strong guardrails to maintain control. They also come with higher cost and latency.\n\nMulti-agent systems unlock scale through specialization and parallel execution.\nBut without careful coordination, they quickly become harder to manage and debug.\n\nAnd in many cases, you don\u2019t need an agent at all.\nA well-designed pipeline is often enough.\n\nThis is where things usually start to break down.\nNot because the model is not capable\nBut because the system was not designed for how it needs to operate in production\n\n\ud83d\udd39 Inputs are inconsistent\n\ud83d\udd39 Data is incomplete\n\ud83d\udd39 Signals can conflict\n\nThis is where architecture stops being a technical detail\nAnd starts becoming a critical decision\n\nThe teams getting this right are not choosing what is easiest to build\nThey are thinking about reliability, control, and how this scales over time\n\nAI typically does not fail at the model layer\nIt fails at the system level\n\nWhich architecture are you using today\nAnd where is it already starting to show cracks\n\nIf you are building or scaling AI systems and want to get the architecture right from the start, reach out to explore how to approach it properly.\n\nhttps://lnkd.in/dp48U4ev\n\n#ai #aiagents #aisystems #aiarchitecture #aiengineering #agentarchitecture\n#softwarearchitecture #strategisthub",
+            "interaction_type": "like",
+            "created_at": 1775645397800,
+            "created_at_iso": "2026-04-08T10:49:57.800Z",
+            "interaction": {
+                "type": "like",
+                "interactor_image_url": "https://media.licdn.com/dms/image/v2/D4D03AQGlSFSwyGR7ag/profile-displayphoto-crop_800_800/B4DZru0gtSJIAI-/0/1764943335086?e=1777507200&v=beta&t=maQxOcGYku7svlu1XF0d_Sx7AbpA2OzJRAKb2zixaFc",
+                "interactor_urn": "urn:li:fsd_profile:ACoAABgbN54BM3uEoDkawCLi03mcoAoRwwxNq0E",
+                "text": "Hassan Mehmood likes this",
+                "interactor_name": "Hassan Mehmood",
+                "interactor_profile_url": "https://www.linkedin.com/in/hassanmehmood6195?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAABgbN54BM3uEoDkawCLi03mcoAoRwwxNq0E",
+                "interactor_public_id": "hassanmehmood6195"
+            },
+            "content_type": "image",
+            "actor": {
+                "public_id": "syedwajeehgillani",
+                "description": "Looking for a Voice AI Agent? We build solutions that lower support costs and boost booked revenue.",
+                "urn": "urn:li:fsd_profile:ACoAACcp7xIBwq3ZXjMQJw0VQFVJ4Q_nHUSKa84",
+                "sub_description": "22h \u2022   ",
+                "name": "Wajeeh ul Hassan",
+                "profile_url": "https://www.linkedin.com/in/syedwajeehgillani?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAACcp7xIBwq3ZXjMQJw0VQFVJ4Q_nHUSKa84",
+                "image_url": "https://media.licdn.com/dms/image/v2/D4D03AQGQD1StI0nmNA/profile-displayphoto-crop_800_800/B4DZvbXIDoIAAQ-/0/1768911832587?e=1777507200&v=beta&t=1MWy0JEp7jaqbjDeY2MPHKDYVQoAAyr8gg_oeyWsXZI"
+            },
+            "urn": "urn:li:fsd_update:(urn:li:activity:7447596594574725121,MEMBER_FEED,DEBUG_REASON,DEFAULT,false)",
+            "activity_url": "https://www.linkedin.com/feed/update/urn:li:activity:7447596594574725121?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7447596594574725121%2CMEMBER_FEED%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=3FAXS%2FQgoOJrjT3KPVu2rQ%3D%3D",
+            "share_url": "https://www.linkedin.com/posts/syedwajeehgillani_ai-aiagents-aisystems-activity-7447297205897678849-RhJa?utm_source=social_share_send&utm_medium=ios_app&rcm=ACoAAGbM-voBu_aPisjWbxReM6P9nEZfCpgslkI",
+            "id": "7447596594574725121",
+            "social_counts": {
+                "num_shares": 0,
+                "reaction_type_counts": {
+                    "like": 8
+                },
+                "num_likes": 8,
+                "num_comments": 1
+            },
+            "share_urn": "urn:li:share:7447282390923763712"
+        },
+        {
+            "social_detail": {
+                "thread_urn": "urn:li:activity:7446934802919878656",
+                "social_detail_urn": "urn:li:fsd_socialDetail:(urn:li:activity:7446934802919878656,urn:li:activity:7447302437909987329,urn:li:highlightedReply:-)"
+            },
+            "content": {
+                "type": "image",
+                "images": [
+                    {
+                        "url": "https://media.licdn.com/dms/image/v2/D4D22AQHDTYNw2sngwg/feedshare-shrink_2048_1536/B4DZ1jH7EcJQAg-/0/1775484516001?e=1777507200&v=beta&t=Jpjh9iuNjhe69zv10Ow1CVkNOcH3eL15WM4PJVB7cV4",
+                        "height": 1336,
+                        "width": 2048
+                    }
+                ],
+                "content_component": "imageComponent"
+            },
+            "backend_urn": "urn:li:activity:7447302437909987329",
+            "commentary": "AI doesn\u2019t create outcomes on its own.\n\nPeople do.\n\nSpent the last few months working closely with this team, and one pattern keeps showing up.\n\nGetting AI to run inside real workflows takes far more effort than building it.\n\nThe work is in the details.\n\n\ud83d\udd39 Fitting it into systems that already exist\n\ud83d\udd39 Handling edge cases that never show up in demos\n\ud83d\udd39 Keeping outputs stable when inputs vary\n\ud83d\udd39 Making sure that one change doesn\u2019t create issues elsewhere\n\nThis is the part that decides whether something actually holds up over time.\n\nThe team has been focused on that layer from the start.\nLess attention on what\u2019s new.\nMore attention on what keeps working every day.\n\nSystems that run under pressure.\nWorkflows that don\u2019t break when things get messy.\n\nOutput that stays consistent.\nProgress has been steady.\n\nThe gap between something that works once and something that keeps working is where most of the effort goes. \n\n#ai #aioperations #aidelivery #productengineering #techteams #strategisthub #innovation",
+            "interaction_type": "like",
+            "created_at": 1775575265386,
+            "created_at_iso": "2026-04-07T15:21:05.386Z",
+            "interaction": {
+                "type": "like",
+                "interactor_image_url": "https://media.licdn.com/dms/image/v2/D4D03AQGlSFSwyGR7ag/profile-displayphoto-crop_800_800/B4DZru0gtSJIAI-/0/1764943335086?e=1777507200&v=beta&t=maQxOcGYku7svlu1XF0d_Sx7AbpA2OzJRAKb2zixaFc",
+                "interactor_urn": "urn:li:fsd_profile:ACoAABgbN54BM3uEoDkawCLi03mcoAoRwwxNq0E",
+                "text": "Hassan Mehmood likes this",
+                "interactor_name": "Hassan Mehmood",
+                "interactor_profile_url": "https://www.linkedin.com/in/hassanmehmood6195?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAABgbN54BM3uEoDkawCLi03mcoAoRwwxNq0E",
+                "interactor_public_id": "hassanmehmood6195"
+            },
+            "content_type": "image",
+            "actor": {
+                "public_id": "syedwajeehgillani",
+                "description": "Looking for a Voice AI Agent? We build solutions that lower support costs and boost booked revenue.",
+                "urn": "urn:li:fsd_profile:ACoAACcp7xIBwq3ZXjMQJw0VQFVJ4Q_nHUSKa84",
+                "sub_description": "1d \u2022   ",
+                "name": "Wajeeh ul Hassan",
+                "profile_url": "https://www.linkedin.com/in/syedwajeehgillani?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAACcp7xIBwq3ZXjMQJw0VQFVJ4Q_nHUSKa84",
+                "image_url": "https://media.licdn.com/dms/image/v2/D4D03AQGQD1StI0nmNA/profile-displayphoto-crop_800_800/B4DZvbXIDoIAAQ-/0/1768911832587?e=1777507200&v=beta&t=1MWy0JEp7jaqbjDeY2MPHKDYVQoAAyr8gg_oeyWsXZI"
+            },
+            "urn": "urn:li:fsd_update:(urn:li:activity:7447302437909987329,MEMBER_FEED,DEBUG_REASON,DEFAULT,false)",
+            "activity_url": "https://www.linkedin.com/feed/update/urn:li:activity:7447302437909987329?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7447302437909987329%2CMEMBER_FEED%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=fBWAQT1oZiDNNAy7486yZA%3D%3D",
+            "share_url": "https://www.linkedin.com/posts/syedwajeehgillani_ai-aioperations-aidelivery-activity-7446934802919878656-6I39?utm_source=social_share_send&utm_medium=ios_app&rcm=ACoAAGbM-voBu_aPisjWbxReM6P9nEZfCpgslkI",
+            "id": "7447302437909987329",
+            "social_counts": {
+                "num_shares": 0,
+                "reaction_type_counts": {
+                    "like": 16,
+                    "appreciation": 1,
+                    "empathy": 3
+                },
+                "num_likes": 20,
+                "num_comments": 0
+            },
+            "share_urn": "urn:li:share:7446921811746910210"
+        },
+        {
+            "social_detail": {
+                "thread_urn": "urn:li:activity:7447297149492494337",
+                "social_detail_urn": "urn:li:fsd_socialDetail:(urn:li:activity:7447297149492494337,urn:li:activity:7447302277301747712,urn:li:highlightedReply:-)"
+            },
+            "content": {
+                "type": "image",
+                "images": [
+                    {
+                        "url": "https://media.licdn.com/dms/image/v2/D4D22AQHPa43EPggB1Q/feedshare-shrink_2048_1536/B4DZ1oN4ZXHQAg-/0/1775569964147?e=1777507200&v=beta&t=VRlnG6beUopsH88TQQcgQpehvfQwTlyGFpHlIYvu8_g",
+                        "height": 1149,
+                        "width": 2048
+                    }
+                ],
+                "content_component": "imageComponent"
+            },
+            "backend_urn": "urn:li:activity:7447302277301747712",
+            "commentary": "Q1 wasn\u2019t about adopting AI for us.\nIt was about building a delivery system.\n\nWe stopped treating AI like an experiment.\nAnd started running it as a production engine from day one.\n\nThat shift required clarity, especially in leadership.\n\nMy input:\n \u2022 Eliminate ambiguity early\n \u2022 Define where AI directly impacts revenue and product velocity\n \u2022 Establish architectural direction before experimentation\n \u2022 Introduce constraints that enable speed without compromising systems\n\nNo abstraction. Just execution.\n\nWhat the team delivered:\n \u2022 AI-powered features shipped across multiple live products\n \u2022 Agent-driven workflows reducing manual effort significantly\n \u2022 Scalable systems built for production, not demos\n \u2022 Parallel delivery across projects without slowing down\n\nWe built AI into how we deliver at every level.\nNot as a layer on top.\n\nQ1 outcome:\n\u2714\ufe0f 2x faster delivery cycles\n\u2714\ufe0f More parallel execution across teams\n\u2714\ufe0f Higher confidence in production releases\n\nAI delivery teams are the core unit of competitive advantage in 2026.\nAnd leadership is the variable that determines whether that unit performs or stalls.\n\nSpeed comes from systems. Systems come from teams.\n\n#ai #aidelivery #aiagents #execution #productengineering #startupgrowth #innovation #aitransformation #q1 #strategisthub",
+            "interaction_type": "like",
+            "created_at": 1775575227094,
+            "created_at_iso": "2026-04-07T15:20:27.094Z",
+            "interaction": {
+                "type": "like",
+                "interactor_image_url": "https://media.licdn.com/dms/image/v2/D4D03AQGlSFSwyGR7ag/profile-displayphoto-crop_800_800/B4DZru0gtSJIAI-/0/1764943335086?e=1777507200&v=beta&t=maQxOcGYku7svlu1XF0d_Sx7AbpA2OzJRAKb2zixaFc",
+                "interactor_urn": "urn:li:fsd_profile:ACoAABgbN54BM3uEoDkawCLi03mcoAoRwwxNq0E",
+                "text": "Hassan Mehmood likes this",
+                "interactor_name": "Hassan Mehmood",
+                "interactor_profile_url": "https://www.linkedin.com/in/hassanmehmood6195?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAABgbN54BM3uEoDkawCLi03mcoAoRwwxNq0E",
+                "interactor_public_id": "hassanmehmood6195"
+            },
+            "content_type": "image",
+            "actor": {
+                "public_id": "mfarhantahir",
+                "description": "I help founders & businesses automate workflows and ship products faster with lean, AI-augmented teams.",
+                "urn": "urn:li:fsd_profile:ACoAABYju14BKPEczpffpLAxlYg5WfZBrIkFl30",
+                "sub_description": "22h \u2022   ",
+                "name": "Farhan Tahir",
+                "profile_url": "https://www.linkedin.com/in/mfarhantahir?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAABYju14BKPEczpffpLAxlYg5WfZBrIkFl30",
+                "image_url": "https://media.licdn.com/dms/image/v2/D4E03AQFmlWR-QJzLNA/profile-displayphoto-crop_800_800/B4EZu7_7byKgAI-/0/1768385658188?e=1777507200&v=beta&t=bOzlC32Hda_-ftxCDDclDqAX6Q1IQXk6jaVyxbo_yMM"
+            },
+            "urn": "urn:li:fsd_update:(urn:li:activity:7447302277301747712,MEMBER_FEED,DEBUG_REASON,DEFAULT,false)",
+            "activity_url": "https://www.linkedin.com/feed/update/urn:li:activity:7447302277301747712?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7447302277301747712%2CMEMBER_FEED%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=T%2BXILYaDafLKKii76Lu5sw%3D%3D",
+            "share_url": "https://www.linkedin.com/posts/mfarhantahir_ai-aidelivery-aiagents-activity-7447297149492494337-kpqf?utm_source=social_share_send&utm_medium=ios_app&rcm=ACoAAGbM-voBu_aPisjWbxReM6P9nEZfCpgslkI",
+            "id": "7447302277301747712",
+            "social_counts": {
+                "num_shares": 0,
+                "reaction_type_counts": {
+                    "like": 11
+                },
+                "num_likes": 11,
+                "num_comments": 0
+            },
+            "share_urn": "urn:li:share:7447280205246660608"
+        },
+        {
+            "backend_urn": "urn:li:activity:7447212332566384640",
+            "social_detail": {
+                "thread_urn": "urn:li:activity:7446896298827378688",
+                "social_detail_urn": "urn:li:fsd_socialDetail:(urn:li:activity:7446896298827378688,urn:li:activity:7447212332566384640,urn:li:highlightedReply:-)"
+            },
+            "commentary": "Want to become a better software engineer? Learn something new every day.\n\nIt doesn't have to be complex.\n\nYears ago, I learned that in Unix, \"everything is a file.\" Four words. But that tiny idea transformed how I understood Unix and every system built on it.\n\nLearning a new programming language or style works the same way. It doesn't just teach you something new. It changes how you think about what you already know.\n\nWhen I picked up C++, I encountered exceptions for the first time. That shifted how I thought about errors entirely. Suddenly, not all errors were equal. Some were \"expected,\" things that could happen during normal operation. Others were truly exceptional and needed special handling. A small distinction, but it rewired my thinking.\n\nThese are just two examples from a career spanning decades. As James Clear writes in Atomic Habits, knowledge compounds. So I keep learning something new every day. It makes me a better engineer and a better leader of engineers.\n\nLearn something new every day.",
+            "interaction_type": "like",
+            "created_at": 1775553782598,
+            "created_at_iso": "2026-04-07T09:23:02.598Z",
+            "interaction": {
+                "type": "like",
+                "interactor_image_url": "https://media.licdn.com/dms/image/v2/D4D03AQGlSFSwyGR7ag/profile-displayphoto-crop_800_800/B4DZru0gtSJIAI-/0/1764943335086?e=1777507200&v=beta&t=maQxOcGYku7svlu1XF0d_Sx7AbpA2OzJRAKb2zixaFc",
+                "interactor_urn": "urn:li:fsd_profile:ACoAABgbN54BM3uEoDkawCLi03mcoAoRwwxNq0E",
+                "text": "Hassan Mehmood likes this",
+                "interactor_name": "Hassan Mehmood",
+                "interactor_profile_url": "https://www.linkedin.com/in/hassanmehmood6195?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAABgbN54BM3uEoDkawCLi03mcoAoRwwxNq0E",
+                "interactor_public_id": "hassanmehmood6195"
+            },
+            "content_type": "text",
+            "actor": {
+                "public_id": "johncrickett",
+                "description": "Helping software engineers become better software engineers by building projects. With or without AI.",
+                "urn": "urn:li:fsd_profile:ACoAAAAADOIB1jesEqZdnwQE5csLme2tAbpHuMg",
+                "sub_description": "2d \u2022   ",
+                "name": "John Crickett",
+                "profile_url": "https://www.linkedin.com/in/johncrickett?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAAADOIB1jesEqZdnwQE5csLme2tAbpHuMg",
+                "image_url": "https://media.licdn.com/dms/image/v2/D4E03AQFt6rZ2n09buA/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1721990590702?e=1777507200&v=beta&t=UjIncSbSJnp7DbC2vfhRk9nHnm9dZVj-BdhpKZfcvUc"
+            },
+            "urn": "urn:li:fsd_update:(urn:li:activity:7447212332566384640,MEMBER_FEED,DEBUG_REASON,DEFAULT,false)",
+            "activity_url": "https://www.linkedin.com/feed/update/urn:li:activity:7447212332566384640?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7447212332566384640%2CMEMBER_FEED%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=zq6sd14nBPhfxJN%2F65YEYw%3D%3D",
+            "share_url": "https://www.linkedin.com/posts/johncrickett_want-to-become-a-better-software-engineer-activity-7446896298827378688-76td?utm_source=social_share_send&utm_medium=ios_app&rcm=ACoAAGbM-voBu_aPisjWbxReM6P9nEZfCpgslkI",
+            "id": "7447212332566384640",
+            "social_counts": {
+                "num_shares": 12,
+                "reaction_type_counts": {
+                    "empathy": 21,
+                    "appreciation": 8,
+                    "like": 248,
+                    "praise": 5,
+                    "interest": 19
+                },
+                "num_likes": 301,
+                "num_comments": 53
+            },
+            "share_urn": "urn:li:share:7446896296642174976"
+        },
+        {
+            "social_detail": {
+                "thread_urn": "urn:li:ugcPost:7447142900544495616",
+                "social_detail_urn": "urn:li:fsd_socialDetail:(urn:li:ugcPost:7447142900544495616,urn:li:activity:7447212291428614144,urn:li:highlightedReply:-)"
+            },
+            "content": {
+                "type": "showcase",
+                "card_subtitle": "Looking for Director Project Management, Chief Technology Officer, Head of Engineering, Senior Project Manager and Professional Services Manager roles",
+                "content_component": "showcaseComponent",
+                "card_url": "https://www.linkedin.com/in/khawaja-haseeb-aa452837/opportunities/job-opportunities/details?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAe7ChwBx8TwfflYYSmwzfZUgqydQlnvX98",
+                "card_title": "Khawaja is open to work"
+            },
+            "backend_urn": "urn:li:activity:7447212291428614144",
+            "commentary": "Hi everyone! I\u2019m seeking a new role and would appreciate your support. If you hear of any opportunities or just want to catch up, please send me a message or comment below. I\u2019d love to reconnect. #OpenToWork\n\nAbout me & what I\u2019m looking for:\n\ud83d\udcbc I\u2019m looking for Project Management, Chief Technology Officer, Head of Engineering, Delivery Manager and Professional Services Manager roles.\n\ud83c\udf0e I\u2019m open to roles in Lahore District.\n\u2b50 I\u2019ve previously worked at Nextbridge, PureLogics, 9T5 Pty Ltd and Visnext Software Solutions.",
+            "interaction_type": "comment",
+            "created_at": 1775553772790,
+            "created_at_iso": "2026-04-07T09:22:52.790Z",
+            "interaction": {
+                "interactor_public_id": "hassanmehmood6195",
+                "interactor_image_url": "https://media.licdn.com/dms/image/v2/D4D03AQGlSFSwyGR7ag/profile-displayphoto-crop_800_800/B4DZru0gtSJIAI-/0/1764943335086?e=1777507200&v=beta&t=maQxOcGYku7svlu1XF0d_Sx7AbpA2OzJRAKb2zixaFc",
+                "comment_text": "CFBR",
+                "comment_details": {
+                    "comment_urn": "urn:li:fsd_comment:(7447212253419917312,urn:li:ugcPost:7447142900544495616)",
+                    "comment_permalink": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7447142900544495616?commentUrn=urn%3Ali%3Acomment%3A%28ugcPost%3A7447142900544495616%2C7447212253419917312%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287447212253419917312%2Curn%3Ali%3AugcPost%3A7447142900544495616%29",
+                    "comment_likes": 1,
+                    "comment_replies": 0,
+                    "commenter_name": "Hassan Mehmood",
+                    "commenter_subtitle": "Building Autonomous Agents & Intelligent Systems | AI-first Engineering | Solution Architect",
+                    "contributed": false,
+                    "commenter_profile_id": "ACoAABgbN54BM3uEoDkawCLi03mcoAoRwwxNq0E",
+                    "display_reason": "VIRAL_COMMENT",
+                    "text": "CFBR",
+                    "commenter_url": "https://www.linkedin.com/in/hassanmehmood6195",
+                    "commenter_urn": "urn:li:fsd_profile:ACoAABgbN54BM3uEoDkawCLi03mcoAoRwwxNq0E",
+                    "commenter_image_url": "https://media.licdn.com/dms/image/v2/D4D03AQGlSFSwyGR7ag/profile-displayphoto-crop_800_800/B4DZru0gtSJIAI-/0/1764943335086?e=1777507200&v=beta&t=maQxOcGYku7svlu1XF0d_Sx7AbpA2OzJRAKb2zixaFc",
+                    "comment_created_at": 1775553763729
+                },
+                "type": "comment",
+                "interactor_urn": "urn:li:fsd_profile:ACoAABgbN54BM3uEoDkawCLi03mcoAoRwwxNq0E",
+                "text": "Hassan Mehmood commented on this",
+                "interactor_name": "Hassan Mehmood",
+                "interactor_profile_url": "https://www.linkedin.com/in/hassanmehmood6195?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAABgbN54BM3uEoDkawCLi03mcoAoRwwxNq0E"
+            },
+            "content_type": "showcase",
+            "actor": {
+                "public_id": "khawaja-haseeb-aa452837",
+                "description": "Professional Services, Project Management, Delivery & Engineering",
+                "urn": "urn:li:fsd_profile:ACoAAAe7ChwBx8TwfflYYSmwzfZUgqydQlnvX98",
+                "sub_description": "1d \u2022   ",
+                "name": "Khawaja Haseeb",
+                "profile_url": "https://www.linkedin.com/in/khawaja-haseeb-aa452837?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAe7ChwBx8TwfflYYSmwzfZUgqydQlnvX98",
+                "image_url": "https://media.licdn.com/dms/image/v2/D4D35AQFpttlptMU3SA/profile-framedphoto-shrink_800_800/B4DZrTkkbZIAAg-/0/1764486170626?e=1776261600&v=beta&t=cmZealhd85nz1binLfY2wWjQq83opBNWUm4XByoM4FE"
+            },
+            "urn": "urn:li:fsd_update:(urn:li:activity:7447212291428614144,MEMBER_FEED,DEBUG_REASON,DEFAULT,false)",
+            "activity_url": "https://www.linkedin.com/feed/update/urn:li:activity:7447212291428614144?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7447212291428614144%2CMEMBER_FEED%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=JpxNchwsvO6x1Q3ACszjyw%3D%3D",
+            "share_url": "https://www.linkedin.com/posts/khawaja-haseeb-aa452837_opentowork-ugcPost-7447142900544495616-K3WR?utm_source=social_share_send&utm_medium=ios_app&rcm=ACoAAGbM-voBu_aPisjWbxReM6P9nEZfCpgslkI",
+            "id": "7447212291428614144",
+            "social_counts": {
+                "num_shares": 2,
+                "reaction_type_counts": {
+                    "like": 49,
+                    "appreciation": 24
+                },
+                "num_likes": 73,
+                "num_comments": 19
+            },
+            "share_urn": "urn:li:ugcPost:7447142900544495616"
+        },
+        {
+            "social_detail": {
+                "thread_urn": "urn:li:ugcPost:7447142900544495616",
+                "social_detail_urn": "urn:li:fsd_socialDetail:(urn:li:ugcPost:7447142900544495616,urn:li:activity:7447212244125343745,urn:li:highlightedReply:-)"
+            },
+            "content": {
+                "type": "showcase",
+                "card_subtitle": "Looking for Director Project Management, Chief Technology Officer, Head of Engineering, Senior Project Manager and Professional Services Manager roles",
+                "content_component": "showcaseComponent",
+                "card_url": "https://www.linkedin.com/in/khawaja-haseeb-aa452837/opportunities/job-opportunities/details?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAAe7ChwBx8TwfflYYSmwzfZUgqydQlnvX98",
+                "card_title": "Khawaja is open to work"
+            },
+            "backend_urn": "urn:li:activity:7447212244125343745",
+            "commentary": "Hi everyone! I\u2019m seeking a new role and would appreciate your support. If you hear of any opportunities or just want to catch up, please send me a message or comment below. I\u2019d love to reconnect. #OpenToWork\n\nAbout me & what I\u2019m looking for:\n\ud83d\udcbc I\u2019m looking for Project Management, Chief Technology Officer, Head of Engineering, Delivery Manager and Professional Services Manager roles.\n\ud83c\udf0e I\u2019m open to roles in Lahore District.\n\u2b50 I\u2019ve previously worked at Nextbridge, PureLogics, 9T5 Pty Ltd and Visnext Software Solutions.",
+            "interaction_type": "like",
+            "created_at": 1775553761512,
+            "created_at_iso": "2026-04-07T09:22:41.512Z",
+            "interaction": {
+                "type": "like",
+                "interactor_image_url": "https://media.licdn.com/dms/image/v2/D4D03AQGlSFSwyGR7ag/profile-displayphoto-crop_800_800/B4DZru0gtSJIAI-/0/1764943335086?e=1777507200&v=beta&t=maQxOcGYku7svlu1XF0d_Sx7AbpA2OzJRAKb2zixaFc",
+                "interactor_urn": "urn:li:fsd_profile:ACoAABgbN54BM3uEoDkawCLi03mcoAoRwwxNq0E",
+                "text": "Hassan Mehmood likes this",
+                "interactor_name": "Hassan Mehmood",
+                "interactor_profile_url": "https://www.linkedin.com/in/hassanmehmood6195?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAABgbN54BM3uEoDkawCLi03mcoAoRwwxNq0E",
+                "interactor_public_id": "hassanmehmood6195"
+            },
+            "content_type": "showcase",
+            "actor": {
+                "public_id": "khawaja-haseeb-aa452837",
+                "description": "Professional Services, Project Management, Delivery & Engineering",
+                "urn": "urn:li:fsd_profile:ACoAAAe7ChwBx8TwfflYYSmwzfZUgqydQlnvX98",
+                "sub_description": "1d \u2022   ",
+                "name": "Khawaja Haseeb",
+                "profile_url": "https://www.linkedin.com/in/khawaja-haseeb-aa452837?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAe7ChwBx8TwfflYYSmwzfZUgqydQlnvX98",
+                "image_url": "https://media.licdn.com/dms/image/v2/D4D35AQFpttlptMU3SA/profile-framedphoto-shrink_800_800/B4DZrTkkbZIAAg-/0/1764486170626?e=1776261600&v=beta&t=cmZealhd85nz1binLfY2wWjQq83opBNWUm4XByoM4FE"
+            },
+            "urn": "urn:li:fsd_update:(urn:li:activity:7447212244125343745,MEMBER_FEED,DEBUG_REASON,DEFAULT,false)",
+            "activity_url": "https://www.linkedin.com/feed/update/urn:li:activity:7447212244125343745?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7447212244125343745%2CMEMBER_FEED%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=kW0METJmDrpnGBnJFfdOzg%3D%3D",
+            "share_url": "https://www.linkedin.com/posts/khawaja-haseeb-aa452837_opentowork-ugcPost-7447142900544495616-K3WR?utm_source=social_share_send&utm_medium=ios_app&rcm=ACoAAGbM-voBu_aPisjWbxReM6P9nEZfCpgslkI",
+            "id": "7447212244125343745",
+            "social_counts": {
+                "num_shares": 2,
+                "reaction_type_counts": {
+                    "like": 49,
+                    "appreciation": 24
+                },
+                "num_likes": 73,
+                "num_comments": 19
+            },
+            "share_urn": "urn:li:ugcPost:7447142900544495616"
+        },
+        {
+            "social_detail": {
+                "thread_urn": "urn:li:ugcPost:7446821104922423296",
+                "social_detail_urn": "urn:li:fsd_socialDetail:(urn:li:ugcPost:7446821104922423296,urn:li:activity:7447211601994178560,urn:li:highlightedReply:-)"
+            },
+            "content": {
+                "document_transcribed_url": "https://media.licdn.com/dms/document/media/v2/D4D1FAQFPOI7Hej4AWQ/feedshare-document-url-metadata-scrapper-pdf/B4DZ1hpzRrHkA4-/0/1775459847854?e=1776261600&v=beta&t=aJD_yjVN2B4Z2s54SD7yAPOh3Iw_wpmVuodJOd3Pa5A",
+                "document_show_download_cta": false,
+                "document_page_count": 4,
+                "document_cover_images": [
+                    {
+                        "height": 487,
+                        "image_urls": [
+                            "https://media.licdn.com/dms/image/v2/D4D1FAQFPOI7Hej4AWQ/feedshare-document-cover-images_480/B4DZ1hpzRrHkBA-/0/1775459848402?e=1776261600&v=beta&t=m-gBxhjaVne3zW4zTc8aCQInDD-znkpmPxr13TB6u1s",
+                            "https://media.licdn.com/dms/image/v2/D4D1FAQFPOI7Hej4AWQ/feedshare-document-cover-images_480/B4DZ1hpzRrHkBA-/1/1775459848402?e=1776261600&v=beta&t=fp21W8PiD8A-UBHG4A3_ojwM6ZoJWM3gdVnxfwsb0GY",
+                            "https://media.licdn.com/dms/image/v2/D4D1FAQFPOI7Hej4AWQ/feedshare-document-cover-images_480/B4DZ1hpzRrHkBA-/2/1775459848402?e=1776261600&v=beta&t=AEiZTiGeZVn37ZEK13I8kdWS2fYte_HXcgn0rTNgENg"
+                        ],
+                        "width": 390
+                    },
+                    {
+                        "height": 806,
+                        "image_urls": [
+                            "https://media.licdn.com/dms/image/v2/D4D1FAQFPOI7Hej4AWQ/feedshare-document-cover-images_800/B4DZ1hpzRrHkBM-/0/1775459848402?e=1776261600&v=beta&t=g9MrjIrWjcW2ffaHVdfbQdrA5kTJkKeW_Bwv2FGLTgQ",
+                            "https://media.licdn.com/dms/image/v2/D4D1FAQFPOI7Hej4AWQ/feedshare-document-cover-images_800/B4DZ1hpzRrHkBM-/1/1775459848402?e=1776261600&v=beta&t=SNr91sHFqtUR3pd8nUF_LzpuIIPgZk66qO-dV5ni1pc",
+                            "https://media.licdn.com/dms/image/v2/D4D1FAQFPOI7Hej4AWQ/feedshare-document-cover-images_800/B4DZ1hpzRrHkBM-/2/1775459848402?e=1776261600&v=beta&t=n-zu6u7p4-Q-t5LLxCsfVgMEpHx3rulzWd8eO-S0otg"
+                        ],
+                        "width": 645
+                    },
+                    {
+                        "height": 1293,
+                        "image_urls": [
+                            "https://media.licdn.com/dms/image/v2/D4D1FAQFPOI7Hej4AWQ/feedshare-document-cover-images_1280/B4DZ1hpzRrHkAs-/0/1775459848816?e=1776261600&v=beta&t=9ZRvYEcTDDjoXCXr1o0kfBvLtoUDOG3FbQwCS1vzkM0",
+                            "https://media.licdn.com/dms/image/v2/D4D1FAQFPOI7Hej4AWQ/feedshare-document-cover-images_1280/B4DZ1hpzRrHkAs-/1/1775459848816?e=1776261600&v=beta&t=lBdYKvgJHpe7Vrl0ns0UlhwT-2AC5sxEPwyQkuhsOlk",
+                            "https://media.licdn.com/dms/image/v2/D4D1FAQFPOI7Hej4AWQ/feedshare-document-cover-images_1280/B4DZ1hpzRrHkAs-/2/1775459848816?e=1776261600&v=beta&t=xcvrlOu1Rj0oSNutrquHhw5UMc4FFQYcolaDJgSUTC8"
+                        ],
+                        "width": 1035
+                    },
+                    {
+                        "height": 1931,
+                        "image_urls": [
+                            "https://media.licdn.com/dms/image/v2/D4D1FAQFPOI7Hej4AWQ/feedshare-document-cover-images_1920/B4DZ1hpzRrHkBQ-/0/1775459851111?e=1776261600&v=beta&t=bo7-hrKJB4_0WVPS8IE6lYo8puMh_1GK9Pce27XjS3k",
+                            "https://media.licdn.com/dms/image/v2/D4D1FAQFPOI7Hej4AWQ/feedshare-document-cover-images_1920/B4DZ1hpzRrHkBQ-/1/1775459851111?e=1776261600&v=beta&t=Z_aYLp0sNItzXgtRhxQytdKsy3WCNQuPD46NlqCXyII",
+                            "https://media.licdn.com/dms/image/v2/D4D1FAQFPOI7Hej4AWQ/feedshare-document-cover-images_1920/B4DZ1hpzRrHkBQ-/2/1775459851111?e=1776261600&v=beta&t=VCAKeibCpXGBjpD5PSJ1LqRVV75qNXaxvCW8IPWqNaI"
+                        ],
+                        "width": 1545
+                    }
+                ],
+                "type": "document",
+                "document_manifest_expires_at": 1776261600000,
+                "document_title": "Leadership at StrategistHub",
+                "document_scan_required": true,
+                "document_urn": "urn:li:digitalmediaAsset:D4D1FAQFPOI7Hej4AWQ",
+                "content_component": "documentComponent",
+                "document_manifest_url": "https://media.licdn.com/dms/document/pl/v2/D4D1FAQFPOI7Hej4AWQ/feedshare-document-master-manifest/B4DZ1hpzRrHkBY-/0/1775459851111?e=1776261600&v=beta&t=aUgtYuB31FOuYCGnNX7Ibj7DrUC7n3SlSy-x9ep6ocY"
+            },
+            "backend_urn": "urn:li:activity:7447211601994178560",
+            "commentary": "Meet Shanawar Shahzad, Head of Business Development at StrategistHub, who plays a key role in driving growth and expanding our business reach.\n\nAt StrategistHub, growth is about building meaningful partnerships, understanding market needs, and creating long-term value.\n\nShanawar contributes by identifying opportunities, strengthening relationships, and supporting initiatives that help move the business forward.\n\nFrom developing partnerships to enabling growth across teams, his work helps shape the direction in which we continue to grow.\n\n\u2728 Here\u2019s to Shanawar and the consistency he brings to building opportunities and driving growth every day.\n\n#teamspotlight #headofbusinessdevelopment #strategisthubleaders #partnerships #salesleadership",
+            "interaction_type": "comment",
+            "created_at": 1775553608416,
+            "created_at_iso": "2026-04-07T09:20:08.416Z",
+            "interaction": {
+                "interactor_public_id": "hassanmehmood6195",
+                "interactor_image_url": "https://media.licdn.com/dms/image/v2/D4D03AQGlSFSwyGR7ag/profile-displayphoto-crop_800_800/B4DZru0gtSJIAI-/0/1764943335086?e=1777507200&v=beta&t=maQxOcGYku7svlu1XF0d_Sx7AbpA2OzJRAKb2zixaFc",
+                "comment_text": "Thanks Hassan Mehmood my brother so thoughtful of you.",
+                "comment_details": {
+                    "comment_urn": "urn:li:fsd_comment:(7446886557338386432,urn:li:ugcPost:7446821104922423296)",
+                    "comment_permalink": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7446821104922423296?commentUrn=urn%3Ali%3Acomment%3A%28ugcPost%3A7446821104922423296%2C7446843696970436609%29&replyUrn=urn%3Ali%3Acomment%3A%28ugcPost%3A7446821104922423296%2C7446886557338386432%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287446843696970436609%2Curn%3Ali%3AugcPost%3A7446821104922423296%29&dashReplyUrn=urn%3Ali%3Afsd_comment%3A%287446886557338386432%2Curn%3Ali%3AugcPost%3A7446821104922423296%29",
+                    "comment_likes": 1,
+                    "comment_replies": 0,
+                    "commenter_name": "Shanawar Shahzad",
+                    "commenter_subtitle": "AI-First GTM & Engineering Partner | Helping Startups Scale Faster with Pre-Vetted Developers & Custom Software Solutions",
+                    "contributed": false,
+                    "commenter_profile_id": "ACoAAC6J8wEBT9zFdHEDpHKtCMRFQcFNz_vpSJg",
+                    "display_reason": "VIRAL_COMMENT",
+                    "text": "Thanks Hassan Mehmood my brother so thoughtful of you.",
+                    "commenter_url": "https://www.linkedin.com/in/shanawar-shahzad",
+                    "commenter_urn": "urn:li:fsd_profile:ACoAAC6J8wEBT9zFdHEDpHKtCMRFQcFNz_vpSJg",
+                    "commenter_image_url": "https://media.licdn.com/dms/image/v2/D4D03AQHDgPwOtcN6Zw/profile-displayphoto-crop_800_800/B4DZ0wpw4KIEAI-/0/1774637759395?e=1777507200&v=beta&t=aYVa3UNvRP2Bhe7oRj3e09xeTY14GnSYfoeTTRV1kA4",
+                    "comment_created_at": 1775476111731
+                },
+                "type": "comment",
+                "interactor_urn": "urn:li:fsd_profile:ACoAABgbN54BM3uEoDkawCLi03mcoAoRwwxNq0E",
+                "text": "Hassan Mehmood loved Shanawar Shahzad\u2019s comment on this",
+                "interactor_name": "Hassan Mehmood",
+                "interactor_profile_url": "https://www.linkedin.com/in/hassanmehmood6195?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAABgbN54BM3uEoDkawCLi03mcoAoRwwxNq0E"
+            },
+            "content_type": "document",
+            "actor": {
+                "sub_description": "2d \u2022   ",
+                "description": "16,183 followers",
+                "name": "StrategistHub"
+            },
+            "urn": "urn:li:fsd_update:(urn:li:activity:7447211601994178560,MEMBER_FEED,DEBUG_REASON,DEFAULT,false)",
+            "activity_url": "https://www.linkedin.com/feed/update/urn:li:activity:7447211601994178560?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7447211601994178560%2CMEMBER_FEED%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=vLioDOyQ5PxxiDYSP26xCA%3D%3D",
+            "share_url": "https://www.linkedin.com/posts/strategisthub_leadership-at-strategisthub-ugcPost-7446821104922423296-Gcak?utm_source=social_share_send&utm_medium=ios_app&rcm=ACoAAGbM-voBu_aPisjWbxReM6P9nEZfCpgslkI",
+            "id": "7447211601994178560",
+            "social_counts": {
+                "num_shares": 1,
+                "reaction_type_counts": {
+                    "like": 20,
+                    "appreciation": 1,
+                    "empathy": 2
+                },
+                "num_likes": 23,
+                "num_comments": 4
+            },
+            "share_urn": "urn:li:ugcPost:7446821104922423296"
+        }
+    ],
+    "message": "For high volume usage and custom pricing, visit https://app.enrichgraph.io or contact us at support@enrichgraph.io"
+}
